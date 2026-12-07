@@ -7,7 +7,7 @@ Here are my raw notes to get Oh-My-Posh working with Terminal and Powershell.
   
 - `Set-ExecutionPolicy RemoteSigned`
 - `winget install Microsoft.WindowsTerminal`
-- `winget install oh-my-posh`
+- `winget install JanDeDobbeleer.OhMyPosh`
 - `Install-Module posh-git -Scope CurrentUser`
 - `Install-Module -Name Terminal-Icons -Repository PSGallery`
 - Install [Nerd Fonts](https://www.nerdfonts.com/font-downloads)
@@ -17,7 +17,7 @@ Here are my raw notes to get Oh-My-Posh working with Terminal and Powershell.
     - Add 
 ```Powershell  
 Import-Module -Name Terminal-Icons  
-oh-my-posh init pwsh --config "$env:POSH_THEMES_PATH\paradox.omp.json" | Invoke-Expression 
+oh-my-posh init pwsh --config paradox | Invoke-Expression  
 ```
 - Terminal->Settings->Defaults->Appearance set to `CaskaydiaCove Nerd Font`
 - Open new powershell window.
