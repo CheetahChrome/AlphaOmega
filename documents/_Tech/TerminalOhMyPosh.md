@@ -28,5 +28,3 @@ If when doing a `dir` or `gci` and seeing boxes for the Terminal-Icons you may n
 ----    
   
 See [How to Set up the Windows terminal with Powershell and Oh My Posh - DEV Community](https://dev.to/slydragonn/how-to-set-up-the-windows-terminal-with-powershell-and-oh-my-posh-2ba4#:~:text=How%20to%20Set%20up%20the%20Windows%20terminal%20with,...%206%206.%20Set%20up%20the%20terminal%20background) for a more graphical rep.
-  
-Note if a `gci` or `dir` 
