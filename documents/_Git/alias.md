@@ -23,13 +23,17 @@ Once done with all work, if there are any untracked files use `git cleanhome` to
 
 ```
 [alias]
-gohome    = !git checkout {development}
-phonehome = !git fetch -p && git pull
-callhome  = !git merge {development}
-cleanhome = !git clean -f
-makehome  = !git switch -c
+	phonehome    = !git fetch -p && git pull
+	gohome       = !git checkout master
+	cleanhome    = !git clean -f
+	makehome     = !git switch -c
+        switchhome   = !git switch -
 
-{development} is usually main
+     # Merge Aliases
+        refreshhome  = !git merge master
+	callhome     = !git merge master
+
+# {development} is usually main
 ```
 
 {: .warning }
