@@ -23,15 +23,18 @@ Once done with all work, if there are any untracked files use `git cleanhome` to
 
 ```
 [alias]
-    gohome    = !git checkout main
-    phonehome = !git fetch -p && git pull
-    callhome  = !git merge main
-    cleanhome = !git clean -f
+gohome    = !git checkout {development}
+phonehome = !git fetch -p && git pull
+callhome  = !git merge {development}
+cleanhome = !git clean -f
+makehome  = !git switch -c
+
+{development} is usually main
 ```
 
 {: .warning }
-The command `callhome` is used when one is on a different branch and one wants to merge the `main` into the working branch.
-
+- The command `callhome` is used when one is on a different branch and one wants to merge the `main` into the working branch.
+- Use `git config --global --edit`
 <div class="mermaid" markdown="0" >
 graph TD;
     A-->B;
